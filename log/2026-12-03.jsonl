@@ -3,5 +3,7 @@
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-03T01:00:00.000Z","hash":"66f6a62e61114967ba3f9faf344e6cd4213d13a4e3adc80052e5bbb557c178ba"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-03T02:00:00.000Z","hash":"b7021a89604dfd6f11c61eef040575387f0b8ed82765d61775512d250d681525"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-03T03:00:00.000Z","hash":"f933efaf2384f2c2526643a6dfcdbcddc1a180e94515b473d19f2594471d886d"}
+{"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-03T04:00:00.000Z","hash":"129d36ae4ab5864f4d4f9d903ff9d2ff5e89293727fc32dbdc929679f9e144b3"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-03T01:00:00.000Z","hash":"9fafecf043f0ff89d9beb16e770b7150ded878f0cbfdafd2c00239ba60d533be"}
+{"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-03T04:00:00.000Z","hash":"866ad18d7307b5992c43b54a7d65b8ce92d73c4333b5b9a25c867f13e63a8f72"}
 {"symbol":"XRP-USD","interval":"1h","bucket":"2026-12-03T00:00:00.000Z","hash":"359158622a3b467d80113fce6f44916594b83e5a8eddae5949247a3b1afc1eba"}
