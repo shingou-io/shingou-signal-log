@@ -1,12 +1,15 @@
 {"symbol":"AVAX-USD","interval":"1h","bucket":"2026-12-04T02:00:00.000Z","hash":"2be6c9e01a7336650fd579ce6825ed21c2561ee396f3f226cdabecd48b80c174"}
 {"symbol":"BNB-USD","interval":"1h","bucket":"2026-12-04T02:00:00.000Z","hash":"f859fa1825ca705d02010cedaa1749d6cb446298303d7d9a5be1da1d8f9740b2"}
+{"symbol":"BNB-USD","interval":"1h","bucket":"2026-12-04T05:00:00.000Z","hash":"58068426e60335f97d363e9ea5a0b9ae7a9869230dcb23775522c109d0e184bc"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-04T00:00:00.000Z","hash":"72eaf11f3beb48a1d044506c50581a69245c2b6bd776e85c6fef13b4667589e2"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-04T01:00:00.000Z","hash":"a4af363573f5568820993d0e828457aa274f6dbdcdc1195901474cb23b59a884"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-04T03:00:00.000Z","hash":"1cc90b2a77691cacf0936c197049102ff44f7052e5917c4b05383fd5c45ca491"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-04T04:00:00.000Z","hash":"59b1677ddf6aea7e81168561b2a579f2404b87c93ae34058b907c45b0a2e657e"}
+{"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-04T05:00:00.000Z","hash":"abd80500f0a211680dcf6244dfc8030fbb88874b01604ee9486711fb27b4f34c"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-04T02:00:00.000Z","hash":"7250d680f5d9cc5d937e8a769d57ba1488034003b7abebe9075596ff9d7f51a9"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-04T03:00:00.000Z","hash":"6e5f24cbdf23da4271c17b7f660ca52a61bedf2a432710d69ce02a1b3bc56e90"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-04T04:00:00.000Z","hash":"e723535f3b5b3f52bceb484178de7de6d161d9ea0c111c6320c539730d49fe47"}
 {"symbol":"HBAR-USD","interval":"1h","bucket":"2026-12-04T02:00:00.000Z","hash":"18d66b868140461ae602651643ea0ae380f012d45f2b859bdb848adc0c7c75fb"}
 {"symbol":"LTC-USD","interval":"1h","bucket":"2026-12-04T02:00:00.000Z","hash":"00b0e039d1d74a3d6e1d8071a6fdd24f8874bbb09313bac5954525bcbb2428e1"}
 {"symbol":"XRP-USD","interval":"1h","bucket":"2026-12-04T01:00:00.000Z","hash":"0baf7e5a70fcb0d74bb71faeb52c542d0ab24152590bcdca9df0659472dbe803"}
+{"symbol":"XRP-USD","interval":"1h","bucket":"2026-12-04T05:00:00.000Z","hash":"4c48e82e87d6299a1bf933ecfa140ff7c8e56ac771b32126d73489ff65b8dbe8"}
