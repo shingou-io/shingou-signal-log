@@ -2,12 +2,15 @@
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-08T01:00:00.000Z","hash":"dfe5fcef02fdfe1eb77c67ac6ba12ded0593b82f2664940a004ac9f2ccc6c902"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-08T02:00:00.000Z","hash":"64f4737e8074bc92ea5dba99b3eb001c1ac2c8ccefa044fece9962f66a8031f7"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-08T03:00:00.000Z","hash":"d78535b5e6a5920b0b5018e1732c48e41bd029f596ae0bbf3b192f769eb78a03"}
+{"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-08T06:00:00.000Z","hash":"58f7529d9dfe493aefd3be3f9276639e0117968869d61e2eebd0902379448d97"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-08T00:00:00.000Z","hash":"6837c5c9f7e37f98f893933163663cc7ed0acc34bafb363c8c6c17275fe7a909"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-08T01:00:00.000Z","hash":"383b2f55d141a5736523f1e60c0708a84dde71d6e9e3c0dc73604eedb414fc6d"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-08T03:00:00.000Z","hash":"c2ca0386b0312f5598f39de9bc0f2734780b4b7bd0b3e6bc793ad02e020e954d"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-08T05:00:00.000Z","hash":"cc6be7f39491b70415e3633343e624471669126352d8798202a556ac58b1f0a1"}
+{"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-08T06:00:00.000Z","hash":"b3f03eed5583e6f32e66fbb2e9c299e45fbb5f7ae4af194149dfc32df60e7020"}
 {"symbol":"LINK-USD","interval":"1h","bucket":"2026-12-08T01:00:00.000Z","hash":"887f4e0f9a8a7c9c23127204f9f8b44f247d5268beaf3ddeb09f34e8d35c4496"}
 {"symbol":"LINK-USD","interval":"1h","bucket":"2026-12-08T02:00:00.000Z","hash":"8116569e42d2dfdb8bd1fe44398fbc311bdfb99296d033126355ac8a4463a413"}
+{"symbol":"LINK-USD","interval":"1h","bucket":"2026-12-08T06:00:00.000Z","hash":"e817411e4871519d9e2b6b349427c5abb0b95f80a6544b748e3532b4c6f0ed50"}
 {"symbol":"NEAR-USD","interval":"1h","bucket":"2026-12-08T01:00:00.000Z","hash":"218e7218a9e7e3e3502528533af20ea3b144528c2f80845cbdf08a26b5d4245f"}
 {"symbol":"SOL-USD","interval":"1h","bucket":"2026-12-08T00:00:00.000Z","hash":"378217dfdb369e325e04941aa4aa63af9331da92696365febcc2af17f6333c46"}
 {"symbol":"SOL-USD","interval":"1h","bucket":"2026-12-08T03:00:00.000Z","hash":"5b2ecb545c712e9147f515266424730c8796a917a972090dc8b1ecadca2fb8cd"}
