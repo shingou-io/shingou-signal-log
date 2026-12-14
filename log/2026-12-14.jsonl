@@ -21,6 +21,7 @@
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-14T14:00:00.000Z","hash":"9ab59adbfdcf93c8f25e44ffa44f33b09d495fc373acea0054ccec73a127fd34"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-14T15:00:00.000Z","hash":"edc63c0600527691a8046a40163e3dbd0432f2bd511d3e8ab13382486893d92c"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-14T16:00:00.000Z","hash":"501917fb5b046a38bc47c8578473c595796d942517400d97bbf695a0d6a8d38d"}
+{"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-14T17:00:00.000Z","hash":"60671ddfa2b139ced5466a8d03a86468b398d504d8e60095f04d91b3e861abd4"}
 {"symbol":"DOGE-USD","interval":"1h","bucket":"2026-12-14T12:00:00.000Z","hash":"a5717be78c72755c4612736da2c3d619639bb5c34ea956bdb7e4edf7da6f10dc"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-14T00:00:00.000Z","hash":"944dd9c6740832deb7ddfc3df2869d288a484f7f0aadb68b0da5fcb70e0cbaba"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-14T06:00:00.000Z","hash":"c7c67f80e6371508c215e6ecdd3ccccc4c10984d5a7ca3341dd1dcf862411922"}
@@ -34,6 +35,7 @@
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-14T14:00:00.000Z","hash":"ebbd3c3930b03d9b10a88b1d4ec2e9190ddad87bdf0cf5396d7ba20671a59c3c"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-14T15:00:00.000Z","hash":"9b2acebd9d2734bd48791f9612a34aec8236d4ec4726478b1d99da480cc2a652"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-14T16:00:00.000Z","hash":"39ae45a7dadc9020e331060474b0753d8efa731ec9a837f1fa27d42caa6d3886"}
+{"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-14T17:00:00.000Z","hash":"19d88ee934fd45ef007ce4fc378b8bc79d1cc7f8d1d134b2bc55bc727f60d403"}
 {"symbol":"LINK-USD","interval":"1h","bucket":"2026-12-14T15:00:00.000Z","hash":"f7e8680bc54a4bbb58efbefdbf0eca775df04276a691a12848c4613d0bff2c93"}
 {"symbol":"NEAR-USD","interval":"1h","bucket":"2026-12-14T14:00:00.000Z","hash":"a314d26a2b2073547838603ac4a9a7336d5cda256070e6aa1e03687dae3f75ab"}
 {"symbol":"SHIB-USD","interval":"1h","bucket":"2026-12-14T13:00:00.000Z","hash":"9db2c4a31a83fbee4cdd268df5403a691d82a083a1ccd008ded0e0bc51fd3caa"}
