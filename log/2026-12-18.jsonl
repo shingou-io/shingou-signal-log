@@ -9,4 +9,5 @@
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-18T05:00:00.000Z","hash":"5e14d1fc47499c43ef9583393ffde90cbd2bce8b690de41385641b84da3096a3"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-18T06:00:00.000Z","hash":"8a3199414ce407bff9df921cd9d91c856b5bb0ce07e5a04e74a763cef7fa66fb"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-18T08:00:00.000Z","hash":"7681d51b0fb7beccefcbc1b9d4f2d287276e0e301656830ac186252a4f4382ef"}
+{"symbol":"LINK-USD","interval":"1h","bucket":"2026-12-18T09:00:00.000Z","hash":"617651b99d082b2657e3620e4e5d62d11b3c4e361bcb9fd8cb78ca9d1be1b60e"}
 {"symbol":"XRP-USD","interval":"1h","bucket":"2026-12-18T00:00:00.000Z","hash":"cc6cbf3415e0305b7e01f02af039a032934e620529d52d0f84704bd4ccd25d90"}
