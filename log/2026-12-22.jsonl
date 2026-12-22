@@ -22,6 +22,7 @@
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-22T20:00:00.000Z","hash":"ad74fb4767c29f5516a878e69c1ee8cbf1420daf95c1919f7289d05cf649c084"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-22T21:00:00.000Z","hash":"d93044f960cc648593281c931bac288652bdb54dbe32c07c4ddb494cc99da759"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-22T22:00:00.000Z","hash":"ae1ba55cef26040c29f2816a328ccf16ddd698b00611876340bf2b4a4be9f84b"}
+{"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-22T23:00:00.000Z","hash":"16ef252c7f7ef3e9afbe3d1cfd2e2af95bc4fcce9f68d9935e5ec82f56064d69"}
 {"symbol":"DOGE-USD","interval":"1h","bucket":"2026-12-22T02:00:00.000Z","hash":"7d88d311ea0f5eb79a986d9f82887eba8940c380b310f3ae5cc6204700de4f5c"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-22T00:00:00.000Z","hash":"c8c726cfc58342d069a3e97afd1555d8ed8a07b9e25dac7a4b03157b08b9c7df"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-22T05:00:00.000Z","hash":"8a3200579305e153bef729db0e9479c9684d5bf6e55e89d9770b19a1c6b5ea98"}
@@ -36,6 +37,7 @@
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-22T20:00:00.000Z","hash":"0ca1b7695e8773598df7c1abefd467bd3c1be3f93143e4987ff08449ecd612b3"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-22T21:00:00.000Z","hash":"70e3478ed0fa1d69e1eaa2a52b912f968323405677d1e9ee0852946b50f75511"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-22T22:00:00.000Z","hash":"b8bdad8a9edbe165eb03353ca4e11c0f8f4acce91a87868978705af4aca585ff"}
+{"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-22T23:00:00.000Z","hash":"3d295aca6691d1381eefd2c3f7599be7a9f42b3404f0550e5d2a51dacbb70430"}
 {"symbol":"LINK-USD","interval":"1h","bucket":"2026-12-22T18:00:00.000Z","hash":"dea60b5fed7237aa03d05b2efda3b6f9395a228e93cc7bd751739a75ea33fa64"}
 {"symbol":"SHIB-USD","interval":"1h","bucket":"2026-12-22T15:00:00.000Z","hash":"a9ad00f157bdd8f7c038a983b2e12e10dd9a364dfff231e3671fc7cd8d75d6eb"}
 {"symbol":"SOL-USD","interval":"1h","bucket":"2026-12-22T16:00:00.000Z","hash":"c3eac80270dd43f20c762a893973d7dd2a83bd479f1ffc60b5e5efb2fe65779c"}
@@ -43,3 +45,4 @@
 {"symbol":"XRP-USD","interval":"1h","bucket":"2026-12-22T10:00:00.000Z","hash":"60bcca1ccaa00199f3d7c1dc1d240fc5be18d60caad127817ceeabe9e43e785d"}
 {"symbol":"XRP-USD","interval":"1h","bucket":"2026-12-22T12:00:00.000Z","hash":"43ab2640fb130005e7bf030abd4495f4279a5cdd5f4e857294f1c7c79e7fa911"}
 {"symbol":"XRP-USD","interval":"1h","bucket":"2026-12-22T13:00:00.000Z","hash":"a835573ba3b829ef287d6dbcadb04d00931c86b693366b52358a4493ef05b78f"}
+{"symbol":"XRP-USD","interval":"1h","bucket":"2026-12-22T23:00:00.000Z","hash":"daa73dea0607f6c6ec88c7ee35f204467c5c461f6f997bc42aba13745a596a2d"}
