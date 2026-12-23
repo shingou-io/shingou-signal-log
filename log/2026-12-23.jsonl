@@ -1,6 +1,8 @@
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-23T00:00:00.000Z","hash":"0fa0df19a34b50ca21f557724fa7db3ea29793fb7606d498452f13482702483a"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-23T01:00:00.000Z","hash":"fafb8079716fe19213ece1bec7e6100cdea8f4ceb2baa91e960d4e3c6fbabe86"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-23T02:00:00.000Z","hash":"7dbb38e08c5caa0efe6072954d9d0edb5218d5ee9fd325bbe2865f2a7212716a"}
+{"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-23T03:00:00.000Z","hash":"2340710db8f7ad79a6f2f6fb0e3e19aee1089d22b5c39d94ac0d13485ce7cef7"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-23T00:00:00.000Z","hash":"5cf7baa147b269bda098f793a42ae6c3706edaa2c11a9d4e51b02ddbffde7b39"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-23T01:00:00.000Z","hash":"a8ed9c0565f3a06547666d2888bb2bdc52fe8cad6ee1bea9ee55eaed07b4bc94"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-23T02:00:00.000Z","hash":"e34af2b80fa850ac0e53e9209b93cc2bee16a32c8c64d38d9aa15a11751e13ab"}
+{"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-23T03:00:00.000Z","hash":"fbc2707178b35f9e2f7836c89168055082710a6c2b63de5e123f81d3c2e05129"}
