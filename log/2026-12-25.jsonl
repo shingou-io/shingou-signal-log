@@ -5,3 +5,4 @@
 {"symbol":"XLM-USD","interval":"1h","bucket":"2026-12-25T01:00:00.000Z","hash":"d78da17f787a61c7ab37441d5e896c8fdaa8ac8436ff1f73492a3378f970cf9a"}
 {"symbol":"XRP-USD","interval":"1h","bucket":"2026-12-25T01:00:00.000Z","hash":"d8b0209b19181708787ed80165ca0de80ae3461898de2814e4fe585025cfeea9"}
 {"symbol":"XRP-USD","interval":"1h","bucket":"2026-12-25T10:00:00.000Z","hash":"8a1eaa8418d0b7dafd1e3438f58293e7b8477f0c27f97c0eeb4cdf4273d10fb1"}
+{"symbol":"XRP-USD","interval":"1h","bucket":"2026-12-25T12:00:00.000Z","hash":"4cb9591af6e50ef71ea5869ecaeafa95d26c939c1171b080a3ee455d769a2263"}
