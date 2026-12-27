@@ -2,3 +2,4 @@
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-27T06:00:00.000Z","hash":"5866610b6a5bde9ceb51b5236d76539e5d286bd54ed44144aa01d5f42aa94e7f"}
 {"symbol":"LINK-USD","interval":"1h","bucket":"2026-12-27T07:00:00.000Z","hash":"a387ebbb7b5d572aa72888ae8e5267e126778876dcdb900059397beda29bd23c"}
 {"symbol":"SOL-USD","interval":"1h","bucket":"2026-12-27T07:00:00.000Z","hash":"a52790a47a88eb3e83478f494849ecd16bd51e8fd7f2383d09e4367168703c93"}
+{"symbol":"XRP-USD","interval":"1h","bucket":"2026-12-27T08:00:00.000Z","hash":"4617cdcc242056e9ff54fd6f6eb91935b72bc7aa296199b2b3f534e59f4ec3a3"}
