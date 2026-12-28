@@ -7,3 +7,4 @@
 {"symbol":"SOL-USD","interval":"1h","bucket":"2026-12-28T06:00:00.000Z","hash":"fab6cf1f75745db7befbd3835c4990382d8c29e7eee9d97a6d08d5bbec73d070"}
 {"symbol":"XRP-USD","interval":"1h","bucket":"2026-12-28T05:00:00.000Z","hash":"20de01a05f5e3bf795f6bdda0b6636f4c38f0441afedec7b2c8a5583459f1961"}
 {"symbol":"XRP-USD","interval":"1h","bucket":"2026-12-28T06:00:00.000Z","hash":"4db5c5a5b79448d4736b8031a11be23213836a6416fb5acb57ac0f34cd76f8bc"}
+{"symbol":"XRP-USD","interval":"1h","bucket":"2026-12-28T07:00:00.000Z","hash":"be152cc0b77f4d1fced32e0a43baba8482e5d7f185cc8becad9693d6cd8d3617"}
