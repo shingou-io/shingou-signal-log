@@ -34,6 +34,7 @@
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-29T19:00:00.000Z","hash":"ad624b8b653a535af8628f0356a222ec1336b7b52f0469cd5957e0f0a9144f3d"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-29T20:00:00.000Z","hash":"2129a5f2d4c83dc8936e9e8f623465b23f5de3dfd197559e2fdc94702cc387b9"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-29T21:00:00.000Z","hash":"eaf42c76b864e0eda5a29e6d4727ade9a72a960670a74cf312d4f12d5022f1d9"}
+{"symbol":"ETH-USD","interval":"1h","bucket":"2026-12-29T22:00:00.000Z","hash":"05cafcfe0b056f18010f8fd79f0473c82af75198c7b002a643db3711c1f93894"}
 {"symbol":"HBAR-USD","interval":"1h","bucket":"2026-12-29T03:00:00.000Z","hash":"e3459400cf5654e969df11c87ac944cf212efc347ad715b54f24b2c4b02a8c91"}
 {"symbol":"HBAR-USD","interval":"1h","bucket":"2026-12-29T21:00:00.000Z","hash":"8803ec1a5dd67b376be0d6e582195b942630d9fc5c3abc2def2bea1d5eb3408d"}
 {"symbol":"INJ-USD","interval":"1h","bucket":"2026-12-29T16:00:00.000Z","hash":"52789a92ea2ce40ef72e915e5ccfd38c9f4d332a287c7ba8137909360de87bc0"}
