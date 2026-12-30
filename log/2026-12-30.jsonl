@@ -18,6 +18,7 @@
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-30T17:00:00.000Z","hash":"7a0faba756627d2ef1ab7f66f6f7356b9a7b2a8f5d848e83b05b6f29146b0c94"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-30T18:00:00.000Z","hash":"268d6db0d02606f3ffd3588d35347fc175097cb50035d1d6ad5061b5c16ed477"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-30T20:00:00.000Z","hash":"7ad45c55c0973cdbbd844e83095930af9c9043e22bf4455e73c891ce9b09c703"}
+{"symbol":"BTC-USD","interval":"1h","bucket":"2026-12-30T21:00:00.000Z","hash":"c83ce4feb11e2538b0903cc3eaf5e5565ee0b73b3f60e2ccd6bc5a013d5c8245"}
 {"symbol":"DOGE-USD","interval":"1h","bucket":"2026-12-30T00:00:00.000Z","hash":"d06e8970bde5020314274a694ff6fddba955726e484db5e028fb59d33039c466"}
 {"symbol":"DOGE-USD","interval":"1h","bucket":"2026-12-30T01:00:00.000Z","hash":"6666aed83c3e43ee3872209d8fe21705daea884f8bfa74268a79047e3e6811e0"}
 {"symbol":"DOGE-USD","interval":"1h","bucket":"2026-12-30T06:00:00.000Z","hash":"7a1d6e2a7f584af6f13f860918883e1062570e8f8390dd7ff6f853dc6c6dcad5"}
@@ -49,6 +50,7 @@
 {"symbol":"SOL-USD","interval":"1h","bucket":"2026-12-30T16:00:00.000Z","hash":"f1bc47c7421d3388bf661aeb24a905b5dc84c6ad090012f99d36e9f794ed719f"}
 {"symbol":"SOL-USD","interval":"1h","bucket":"2026-12-30T17:00:00.000Z","hash":"6ef7c94d06a047f084b4ad79c4d6b512d78ac698e736f16f3c101b91360a7ab4"}
 {"symbol":"SOL-USD","interval":"1h","bucket":"2026-12-30T18:00:00.000Z","hash":"d704aea9572362d31c89973c5fc51b4277d803c700a281a23d11d267b9d5c232"}
+{"symbol":"SOL-USD","interval":"1h","bucket":"2026-12-30T21:00:00.000Z","hash":"d45c38f922afc92755f4cbfcc062f86a4688dcb674dd5612ee1fd00bfa261861"}
 {"symbol":"TRX-USD","interval":"1h","bucket":"2026-12-30T12:00:00.000Z","hash":"c52209a8303501b8717d9a5c1a253d52e2b93e6b23a2a1348c88fe1353738b64"}
 {"symbol":"XRP-USD","interval":"1h","bucket":"2026-12-30T06:00:00.000Z","hash":"d4e743a5f470036067490aab6c234a64edf53b2187a68684dc130731fd86473f"}
 {"symbol":"XRP-USD","interval":"1h","bucket":"2026-12-30T10:00:00.000Z","hash":"4b59756f8e8ab8f28b26cce166cab654ce00bb4fdfdcaa97a7026f2f5148038f"}
