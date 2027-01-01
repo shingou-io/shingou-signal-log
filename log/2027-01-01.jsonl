@@ -7,3 +7,4 @@
 {"symbol":"ETH-USD","interval":"1h","bucket":"2027-01-01T09:00:00.000Z","hash":"a993dad4c0496e07147fcc779229cda28dd8b96a72fe3516b393fe3bb4af2f42"}
 {"symbol":"XRP-USD","interval":"1h","bucket":"2027-01-01T06:00:00.000Z","hash":"b54938fc7d85046c63635541cfbf194eb67f4d89be5577ae485bafdff2c465d1"}
 {"symbol":"XRP-USD","interval":"1h","bucket":"2027-01-01T09:00:00.000Z","hash":"5a376d1c5cb50668bb3e7631b7e0ab039d8fa5de8cfa9906d3c6d1d958168784"}
+{"symbol":"XRP-USD","interval":"1h","bucket":"2027-01-01T12:00:00.000Z","hash":"23496d1c8d1e314db67e72c57acfa3a5a4bf238657fac19c63990579e920c9e4"}
