@@ -1,12 +1,16 @@
+{"symbol":"BNB-USD","interval":"1h","bucket":"2027-01-01T15:00:00.000Z","hash":"a0346d8bab82df0b3b0915b73438f0bc3e57bfc314d771417964d8114d1181b4"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2027-01-01T00:00:00.000Z","hash":"7f5981539d3f3024a71a2190288bff2f1da29476af1a1516d1afd34bb3455caf"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2027-01-01T01:00:00.000Z","hash":"dced81e1fdc83bc86767944681c98484afab047b47921d4d134aa3c2f3510580"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2027-01-01T07:00:00.000Z","hash":"492ee61270a12601b49f9325ca90d4c66f9fd4c2c84777ca1ffb6fd1ffd8f8be"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2027-01-01T08:00:00.000Z","hash":"8173f316c2db8f636744f0cf17121fe3e6af2223cca08be2f6aee6ae29fba69b"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2027-01-01T13:00:00.000Z","hash":"06af5e10908b3e28eedd2aedec1078d02809f9cb1b47e59a05254f73851efeaf"}
 {"symbol":"BTC-USD","interval":"1h","bucket":"2027-01-01T14:00:00.000Z","hash":"09b632f71399c57a5221f473c3f1a553253bd1f9ba63d56568737bd699c455fd"}
+{"symbol":"BTC-USD","interval":"1h","bucket":"2027-01-01T15:00:00.000Z","hash":"81137fb01ea416674d328e794e69f7d4593439144e7324180d9dd4460ff5a6db"}
+{"symbol":"DOGE-USD","interval":"1h","bucket":"2027-01-01T15:00:00.000Z","hash":"ead78d2471c473160d430ddf61657b86a6375a66716f663088816b7cb017e7a2"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2027-01-01T01:00:00.000Z","hash":"9a955c2b4018ec8cc48e8de421e9c048438da668fb01d606591fb3db4bcf8cbc"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2027-01-01T08:00:00.000Z","hash":"7a457f22f1c8cc00e3c4cbaf4889c40297035e545e5554049bad61cb0f31057f"}
 {"symbol":"ETH-USD","interval":"1h","bucket":"2027-01-01T09:00:00.000Z","hash":"a993dad4c0496e07147fcc779229cda28dd8b96a72fe3516b393fe3bb4af2f42"}
+{"symbol":"ETH-USD","interval":"1h","bucket":"2027-01-01T15:00:00.000Z","hash":"340b45e1b0b5c6f9634e31de61593707c08332f0b95d9efd938399eef23038f6"}
 {"symbol":"SOL-USD","interval":"1h","bucket":"2027-01-01T14:00:00.000Z","hash":"d95b14c4e157451e6a445a4d95e60b26ed827821e1a190b43ad9f4608335c00d"}
 {"symbol":"TRX-USD","interval":"1h","bucket":"2027-01-01T14:00:00.000Z","hash":"449022d028d64f4a1f50bf1af828e824058831e66e0f2da29401f06d92a81c8b"}
 {"symbol":"XRP-USD","interval":"1h","bucket":"2027-01-01T06:00:00.000Z","hash":"b54938fc7d85046c63635541cfbf194eb67f4d89be5577ae485bafdff2c465d1"}
